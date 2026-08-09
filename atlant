@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ООО Морское агентство Атлант</title>
+  <style>
+    :root { --accent:#1e3a8a; --bg:#f6f7fb; --text:#111; --muted:#555; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family: Arial, sans-serif; color:var(--text); background:#fff; }
+    header { position: sticky; top:0; background:#0b2540; color:#fff; padding:12px 20px; display:flex; justify-content:space-between; align-items:center; }
+    nav ul { list-style:none; margin:0; padding:0; display:flex; gap:16px; }
+    nav a { color:#fff; text-decoration:none; font-weight:600; }
+    .brand { font-weight:700; }
+
+    .hero { padding:60px 20px; background: linear-gradient(135deg, #0b2540 0%, #1e3a8a 60%); color:white; }
+    .hero h1 { margin:0 0 8px; font-size:2.4rem; }
+    .hero p { max-width:700px; font-size:1.05rem; opacity:.95; }
+    .hero a { display:inline-block; margin-top:12px; padding:10px 14px; background:#fff; color:#1e3a8a; border-radius:6px; text-decoration:none; font-weight:700; }
+
+    section { padding:40px 20px; max-width:1100px; margin:0 auto; }
+    h2 { margin-top:0; font-size:2rem; }
+
+    .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap:16px; }
+    .card { border:1px solid #e5e7eb; border-radius:8px; padding:16px; background:#fff; }
+
+    .contact form { display:flex; flex-direction:column; gap:10px; max-width:420px; }
+    input, textarea { padding:10px; border:1px solid #ccc; border-radius:6px; font:inherit; }
+    button { padding:12px 16px; background:#1e3a8a; color:white; border:none; border-radius:6px; cursor:pointer; font-weight:700; }
+    footer { text-align:center; padding:20px; color:#666; border-top:1px solid #eee; }
+
+    @media (max-width:600px){
+      .hero { padding:40px 12px; }
+      .hero h1 { font-size:2rem; }
+      .grid { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">ООО Морское агентство Атлант</div>
+    <nav aria-label="Главная навигация">
+      <ul>
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#about">О нас</a></li>
+        <li><a href="#fleet">Флот</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="home" aria-label="Главная">
+    <h1>Безопасная и эффективная морская логистика</h1>
+    <p>ООО Морское агентство Атлант — ваш партнер по фрахтовым операциям, портовому обслуживанию и кадровому обеспечению в морской отрасли.</p>
+    <a href="#contacts" aria-label="Связаться">Связаться</a>
+  </section>
+
+  <section id="services" aria-label="Услуги">
+    <h2>Наши услуги</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Портовое агентирование</h3>
+        <p>Полное сопровождение судна в порту: оформление документов, координация работ, таможенные формальности.</p>
+      </div>
+      <div class="card">
+        <h3>Фрахтовые операции</h3>
+        <p>Организация перевозок морем: поиск перевозчика, расчеты, страхование и мониторинг груза.</p>
+      </div>
+      <div class="card">
+        <h3>Экипаж и кадровое обеспечение</h3>
+        <p>Поиск и подбор экипажа, оформление документов, адаптация к заказчикам.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-label="О нас">
+    <h2>О компании</h2>
+    <p>Мы — команда профессионалов с опытом в морской торговле и портовых операциях. Помогаем снизить риски и ускорить процессы.</p>
+  </section>
+
+  <section id="fleet" aria-label="Флот">
+    <h2>Флот и клиенты</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Флот: обзор услуг</h3>
+        <p>Работаем с расписанием и требованиями к портам захода, чтобы рейсы шли по плану.</p>
+      </div>
+      <div class="card">
+        <h3>Наши клиенты</h3>
+        <p>Судоходные компании, грузоотправители и брокеры, которым нужна надежная поддержка.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts" aria-label="Контакты" class="contact">
+    <h2>Контакты</h2>
+    <p>Свяжитесь с нами, чтобы обсудить задачи и запросы.</p>
+    <p>Электронная почта: <a href="mailto:info@example.ru">info@example.ru</a></p>
+    <p>Телефон: +7 999 000-00-00</p>
+    <!-- Простой способ связаться без серверной части: ссылка на письмо -->
+    <p><a href="mailto:info@example.ru?subject=Задача по фрахту">Написать нам письмо</a></p>
+  </section>
+
+  <footer>© 2026 ООО Морское агентство Атлант. Все права защищены.</footer>
+</body> 
+</html>
